@@ -20,7 +20,7 @@ _Kan worden opgelost door een [-aria-label] toe te voegen in de html van de link
 _Kan worden opgelost door het contrast te verhogen, [lees meer](https://dequeuniversity.com/rules/axe/4.9/color-contrast)_
 <br><br><br>
 ## Aanvullende items om handmatig te controleren
-**Extra items buiten de Lighthouse test die eventueel handig zijn om te controleren** <br>
+**Extra items vanuit de Lighthouse test die je handmatig kan controleren** <br>
 ***
 * Interactive controls are keyboard focusable ?
 * Interactive elements indicate their purpose and state ?
@@ -32,6 +32,11 @@ _Kan worden opgelost door het contrast te verhogen, [lees meer](https://dequeuni
 * Offscreen content is hidden from assistive technology ?
 * Custom controls have associated labels ?
 * Custom controls have ARIA roles ?
+<br><br>_**Extra toegevoegd van [handmatige test](https://web.dev/articles/how-to-review?utm_source=lighthouse&utm_medium=devtools)**_<br><br>
+* skiplink, een link die links boven komt zodat je gelijk naar de belangrijkste inhoud van de pagina gaat ?
+* tab indicator die goed werkt van links naar rechts en boven naar onder (tabindex van -1) ?
+* screenreader die werkt?
+* aXe extension checken op laag contrast ?
 
 ***
 
