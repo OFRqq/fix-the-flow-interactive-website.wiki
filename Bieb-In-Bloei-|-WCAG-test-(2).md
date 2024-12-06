@@ -10,7 +10,7 @@ Oplossingen na de eerste lighthouse test
 * Namen en Labels zijn [toegepast](https://github.com/OFRqq/fix-the-flow-interactive-website/commit/bf58e01bed81fe20880a56f60adfe247dcbcb4f8) op afbeeldingen en links
 ### Contrast
 **De contrastverhouding van achtergrond- en voorgrondkleuren is niet voldoende**
-* Contrast is verbeterd en [toegepast](https://github.com/OFRqq/fix-the-flow-interactive-website/commit/0c513b385ba4dfbb0f6ed0462a355e4f630756ec), [extra info](https://webaim.org/resources/contrastchecker/?fcolor=491B02&bcolor=FF8D06)
+* Contrast is verbeterd en [toegepast](https://github.com/OFRqq/fix-the-flow-interactive-website/commit/0c513b385ba4dfbb0f6ed0462a355e4f630756ec), de [before](https://webaim.org/resources/contrastchecker/?fcolor=F9E9C2&bcolor=FF8D06) en [after](https://webaim.org/resources/contrastchecker/?fcolor=491B02&bcolor=FF8D06)
 
 ## Aanvullende items om handmatig te controleren
 **Extra items vanuit de Lighthouse test die je handmatig kan controleren** <br>
